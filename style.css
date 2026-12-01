@@ -1,0 +1,66 @@
+/* Fundo da página */
+body {
+    background-color: #e9ecef;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilização da caixa do cartão */
+.cartao {
+    background-color: #ffffff;
+    width: 280px;
+    
+    /* 1. MARGIN: Afasta o cartão do topo e centraliza na tela */
+    margin: 60px auto;
+    
+    /* 2. PADDING: Espaço interno para o texto não encostar na borda */
+    padding: 20px;
+    }
+
+/* Estilização da caixa do cartão */
+.cartao {
+    background-color: #ffffff;
+    width: 280px;
+    
+    /* 1. MARGIN: Afasta o cartão do topo e centraliza na tela */
+    margin: 60px auto;
+    
+    /* 2. PADDING: Espaço interno para o texto não encostar na borda */
+    padding: 20px;
+    
+    /* 3. BORDER: Moldura com espessura (3px), estilo (solid) e cor (#2b580c) */
+    border: 3px solid #2b580c;
+    
+    /* Arredondamento da borda */
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Estilo do botão */
+button {
+    padding: 8px 16px;
+    border: 2px solid #2b580c;
+    background-color: #2b580c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+    /* 3. BORDER: Moldura com espessura (3px), estilo (solid) e cor (#2b580c) */
+    border: 3px solid #2b580c;
+    
+    /* Arredondamento da borda */
+    border-radius 10px;
+    text-align center
+
+
+/* Estilo do botão */
+button {
+    padding: 8px 16px;
+    border: 2px solid #2b580c;
+    background-color: #2b580c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
